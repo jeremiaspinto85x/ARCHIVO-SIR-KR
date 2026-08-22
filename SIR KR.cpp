@@ -555,7 +555,7 @@ void moverSirKR(Partida *p, int dx, int dy) {
         }
         else if (c == DIAMANTE) {
             p->sirKR.puntos += 5000;
-            p->sirKR.vidas++; // Otorga 1 vida extra
+            p->sirKR.vidas++;
             p->n_cerezas = 0;
             Beep(1500, 50); Beep(2000, 50); Beep(2500, 80);
         }
